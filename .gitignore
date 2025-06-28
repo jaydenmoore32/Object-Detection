@@ -1,0 +1,6 @@
+#pycache folder
+__pycache__/
+#all txt files
+*.txt
+#model files
+*.pt
